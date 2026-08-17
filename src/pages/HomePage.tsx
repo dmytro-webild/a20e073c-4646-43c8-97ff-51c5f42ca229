@@ -106,7 +106,6 @@ export default function HomePage() {
       description="Join our growing list of satisfied customers who trust us with their backyard paradise."
       testimonials={[
         {
-          id: "1",
           name: "Sarah Miller",
           role: "Homeowner",
           company: "Delran",
@@ -114,7 +113,6 @@ export default function HomePage() {
           imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-pool_23-2148588693.jpg",
         },
         {
-          id: "2",
           name: "David W.",
           role: "Client",
           company: "South Jersey",
@@ -122,7 +120,6 @@ export default function HomePage() {
           imageSrc: "http://img.b2bpic.net/free-photo/beautiful-young-african-american-woman-smiling-cheerful-friendly-face-laughing-confident_839833-29956.jpg",
         },
         {
-          id: "3",
           name: "Emily R.",
           role: "Homeowner",
           company: "Delran",
@@ -130,7 +127,6 @@ export default function HomePage() {
           imageSrc: "http://img.b2bpic.net/free-photo/young-people-having-fun-enjoying-swimming-pool_259150-59138.jpg",
         },
         {
-          id: "4",
           name: "James B.",
           role: "Client",
           company: "South Jersey",
@@ -138,7 +134,6 @@ export default function HomePage() {
           imageSrc: "http://img.b2bpic.net/free-photo/attractive-stylish-blond-smiling-woman-straw-red-hat-blouse-summer-fashion-outfit-holding-using-smart-phone-cafe_285396-8349.jpg",
         },
         {
-          id: "5",
           name: "Linda P.",
           role: "Homeowner",
           company: "Delran",
