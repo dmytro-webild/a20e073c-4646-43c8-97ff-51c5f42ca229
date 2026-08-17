@@ -13,7 +13,12 @@ export default function HomePage() {
   <div id="hero" data-section="hero">
     <SectionErrorBoundary name="hero">
           <HeroCenteredLogos
-      avatarText="https://picsum.photos/seed/avatartext/800/600"
+      avatarsSrc={[
+        "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80"
+      ]}
+      avatarText="Trusted by 500+ local homeowners"
       title="Trusted Pool Repair & Supply in Delran, NJ"
       description="Professional maintenance, repair, and supply solutions for your backyard oasis. Serving the South Jersey area with reliable, 5-star service."
       primaryButton={{
@@ -24,6 +29,7 @@ export default function HomePage() {
         text: "Get a Free Quote",
         href: "#contact",
       }}
+      names={["Hayward", "Pentair", "Jandy", "Raypak"]}
       imageSrc="http://img.b2bpic.net/free-photo/stylish-young-beautiful-fit-slim-blonde-woman-summer-blue-top-short-skirt_343596-3080.jpg"
       textAnimation="fade-blur"
     />
